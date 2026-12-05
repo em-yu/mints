@@ -1,0 +1,10 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/em-yu/mints-frontend
+[submodule "backend"]
+	path = backend
+	url = https://github.com/em-yu/mints-backend
+[submodule "embedded"]
+	path = embedded
+	url = https://github.com/imoyer/stepdance
+	branch = dev-python-serial
