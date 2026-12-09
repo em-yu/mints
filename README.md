@@ -8,7 +8,7 @@ See paper webpage for more info >> https://em-yu.github.io/research/mints/
 
 ## Computer setup
 
-More details about installation and usage can be found in the READMEs of individual repositories ([frontend](frontend), [backend](backend)).
+More details about installation and usage can be found in the READMEs of individual repositories ([frontend](https://github.com/em-yu/mints-frontend/tree/main), [backend](https://github.com/em-yu/mints-backend/tree/main)).
 
 The frontend and backend can be used independently of a CNC machine and Stepdance board by running the backend in `--no-machine` mode (useful to try out the system if you do not have access to a Stepdance board or CNC machine).
 
